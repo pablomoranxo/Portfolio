@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prototipo investigación — xostoi</title>
+  <meta name="description" content="Portfolio de Pablo Morán — diseñador multidisciplinar." />
+  <meta property="og:title" content="xostoi — Pablo Morán" />
+  <meta property="og:description" content="Diseñador multidisciplinar. Identidad visual, producto e interfaz." />
+  <meta property="og:url" content="https://xostoi.com" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="index.css?v=20261021-1910" />
+  <link rel="stylesheet" href="prototipo-nido.css?v=8" />
+</head>
+<body>
+
+  <!-- LANG TOGGLE FIJO -->
+  <div id="lang-fixed">
+    <span id="langToggle" role="button" tabindex="0" aria-label="Cambiar idioma">EN</span>
+  </div>
+
+  <!-- HEADER STICKY -->
+  <header id="siteHeader">
+    <a href="#home" class="header-name">Pablo Morán</a>
+    <nav class="header-nav" aria-label="Navegación">
+      <a href="#about"   class="header-nav-link">info</a>
+      <a href="#work"    class="header-nav-link">work</a>
+      <a href="#contact" class="header-nav-link">contact</a>
+      <span class="header-nav-link header-lang" id="langToggleHeader" role="button" tabindex="0" aria-label="Cambiar idioma">EN</span>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ══════════════════════════════
+         LANDING #home
+         ══════════════════════════════ -->
+    <section id="home">
+      <video class="hero-bg-video bg-video" autoplay loop muted playsinline preload="auto" disablepictureinpicture disableremoteplayback aria-hidden="true">
+        <source src="Comp1.webm" type="video/webm">
+        <source src="Comp1.mp4" type="video/mp4">
+      </video>
+      <img class="hero-bg-gif" src="Comp-1_1.gif" alt="" aria-hidden="true" />
+      <div class="home-block">
+        <p class="home-greeting">
+          <span class="greeting-light" id="heroLight">hola, soy </span><span class="greeting-bold">Pablo Morán</span>
+        </p>
+        <nav class="home-nav" aria-label="Navegación principal">
+          <a href="#about"   class="landing-nav-item">info</a>
+          <a href="#work"    class="landing-nav-item">work</a>
+          <a href="#contact" class="landing-nav-item">contact</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         ABOUT #about
+         ══════════════════════════════ -->
+    <section id="about">
+      <div class="section-content">
+        <h2 class="section-title" data-i18n data-es="info" data-en="info">info</h2>
+        <div class="about-inner">
+          <p class="about-statement" id="aboutPara1">Diseñador multidisciplinar formado entre Madrid y Múnich.</p>
+          <p class="about-statement" id="aboutPara2"><strong>Transformo ideas en narrativas visuales claras y memorables, diseño con intención.</strong></p>
+          <a href="#contact" class="about-cta" id="aboutCta">Siempre abierto a nuevos retos.</a>
+          <img src="foto-perfil.jpg" alt="Pablo Morán" class="about-photo" onerror="this.style.display='none'" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         WORK #work
+         ══════════════════════════════ -->
+    <section id="work">
+      <div class="section-content">
+        <h2 class="section-title">work</h2>
+        <div class="project-grid-wrap">
+          <ul class="project-grid" id="projectList">
+
+            <li class="project-card project-card--sommer" data-project="sommer">
+              <div class="project-card__cover">
+                <img loading="lazy" decoding="async" src="proyecto6-1.gif" alt="Sommernachtstraum" />
+              </div>
+              <p class="project-card__title">Sommernachtstraum</p>
+              <p class="project-card__label" data-i18n data-es="Diseño conceptual" data-en="Conceptual design">Diseño conceptual</p>
+            </li>
+
+            <li class="project-card" data-project="nido">
+              <div class="project-card__cover">
+                <img loading="lazy" decoding="async" src="proyecto3-14.jpg" alt="Nido" />
+              </div>
+              <p class="project-card__title">Nido</p>
+              <p class="project-card__label" data-i18n data-es="Identidad" data-en="Identity">Identidad</p>
+            </li>
+
+            <li class="project-card" data-project="gofind">
+              <div class="project-card__cover">
+                <img loading="lazy" decoding="async" src="proyecto4-4.jpg" alt="Go&amp;Find" />
+              </div>
+              <p class="project-card__title">Go&amp;Find</p>
+              <p class="project-card__label" data-i18n data-es="Interfaz" data-en="Interface">Interfaz</p>
+            </li>
+
+            <li class="project-card project-card--crop" data-project="picara">
+              <div class="project-card__cover">
+                <img loading="lazy" decoding="async" src="proyecto1-1.png" alt="Pícara Burgers" />
+              </div>
+              <p class="project-card__title">Pícara Burgers</p>
+              <p class="project-card__label" data-i18n data-es="Identidad visual" data-en="Visual identity">Identidad visual</p>
+            </li>
+
+            <li class="project-card" data-project="mirtha">
+              <div class="project-card__cover">
+                <img loading="lazy" decoding="async" src="proyecto5-1.jpg" alt="Mirtha" />
+              </div>
+              <p class="project-card__title">Mirtha</p>
+              <p class="project-card__label" data-i18n data-es="Tipografía" data-en="Typography">Tipografía</p>
+            </li>
+
+            <li class="project-card" data-project="pablo">
+              <div class="project-card__cover">
+                <img loading="lazy" decoding="async" src="proyecto2-1.png" alt="Pablo I" />
+              </div>
+              <p class="project-card__title">Pablo I</p>
+              <p class="project-card__label" data-i18n data-es="Diseño de producto" data-en="Product design">Diseño de producto</p>
+            </li>
+
+          </ul>
+        </div>
+        <div class="project-dots" id="projectDots" aria-label="Proyectos"></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════
+         CONTACT #contact
+         ══════════════════════════════ -->
+    <section id="contact">
+      <video class="contact-bg-video bg-video" autoplay loop muted playsinline preload="auto" disablepictureinpicture disableremoteplayback aria-hidden="true">
+        <source src="estrellas-cielo.mp4" type="video/mp4">
+      </video>
+      <img class="contact-bg-gif" src="estrellas-cielo.gif" alt="" aria-hidden="true" />
+      <div class="section-content">
+        <div class="contact-inner">
+          <p class="contact-hablemos" id="contactHablemos" data-i18n data-es="Hablemos." data-en="Let's talk.">Hablemos.</p>
+          <div class="contact-links">
+            <a href="mailto:pablomoran.xo@gmail.com" class="contact-link">pablomoran.xo@gmail.com</a>
+            <a href="https://instagram.com/xostoi" target="_blank" rel="noopener" class="contact-link">@xostoi <span class="contact-note">(work &amp; thoughts)</span></a>
+          </div>
+          <div class="contact-cv">
+            <span class="contact-cv__label">CV </span><a href="CV-ES.pdf" target="_blank" rel="noopener" class="contact-cv__lang">ES</a><span class="contact-cv__sep"> / </span><a href="CV-EN.pdf" target="_blank" rel="noopener" class="contact-cv__lang">EN</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- HOVER PREVIEW -->
+  <div id="work-preview">
+    <img id="work-preview-img" src="" alt="" />
+  </div>
+
+
+  <!-- ══════════════════════════════
+       OVERLAY: Detalle de proyecto
+       ══════════════════════════════ -->
+  <div id="view-detail" class="overlay">
+
+    <p class="detail-counter" id="detailCounter"></p>
+    <div id="detail-related"></div>
+
+    <!-- Sommernachtstraum -->
+    <div class="detail detail--gallery" id="detail-sommer">
+      <header class="gallery-head gallery-head--long">
+        <div class="gallery-head__title">
+          <h2 class="gallery-head__name">Sommernachtstraum</h2>
+          <p class="detail__meta" data-i18n data-es="Diseño conceptual — proyecto personal" data-en="Conceptual design — personal project">Diseño conceptual — proyecto personal</p>
+          <p class="gallery-head__year">2026</p>
+        </div>
+        <div class="gallery-head__text">
+          <p class="detail__desc" id="sommerDesc">Cartel para una noche de verano en Múnich. El proyecto parte del legado visual de Otl Aicher —arquitecto de la identidad de los Juegos Olímpicos del 72— para construir una pieza que habla ese mismo idioma: tipografía precisa, geometría limpia, color que no pide permiso. Un diseño de los setenta que podría ser de hoy.</p>
+          <div class="detail__process">
+            <button class="detail__process-toggle" aria-expanded="false" aria-controls="process-sommer">
+              <span data-i18n data-es="Ideación" data-en="Ideation">Ideación</span>
+              <svg class="detail__process-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="detail__process-body" id="process-sommer">
+              <p class="detail__process-text" data-i18n data-es="Era mi despedida del Erasmus en Múnich. Tenía que hacer algo con eso. La ciudad ya tenía un lenguaje visual que no necesita traducción — el de Otl Aicher para los Juegos del 72. Tomé prestado su sistema: la cuadrícula, la Univers, el naranja. El cartel no cita al diseñador, habla el mismo idioma." data-en="It was my Erasmus farewell in Munich. I had to do something with that. The city already had a visual language that needs no translation — Otl Aicher&apos;s for the 1972 Games. I borrowed his system: the grid, Univers, the orange. The poster doesn&apos;t quote the designer — it speaks the same language.">Era mi despedida del Erasmus en Múnich. Tenía que hacer algo con eso. La ciudad ya tenía un lenguaje visual que no necesita traducción — el de Otl Aicher para los Juegos del 72. Tomé prestado su sistema: la cuadrícula, la Univers, el naranja. El cartel no cita al diseñador, habla el mismo idioma.</p>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="detail__gallery">
+        <figure class="gallery__item" style="--r:0.714"><img loading="lazy" decoding="async" src="proyecto6-1.gif" width="1200" height="1680" alt="Sommernachtstraum — 1" /></figure>
+        <figure class="gallery__item" style="--r:1.778"><img loading="lazy" decoding="async" src="proyecto6-2.gif" width="3840" height="2160" alt="Sommernachtstraum — 2" /></figure>
+        <figure class="gallery__item" style="--r:1.333"><img loading="lazy" decoding="async" src="proyecto6-3.jpg" width="3840" height="2880" alt="Sommernachtstraum — 3" /></figure>
+      </div>
+    </div>
+
+    <!-- Nido -->
+    <div class="detail detail--gallery" id="detail-nido">
+      <div class="snap project-intro">
+      <header class="gallery-head">
+        <div class="gallery-head__title">
+          <h2 class="gallery-head__name">Nido</h2>
+          <p class="detail__meta" data-i18n data-es="Identidad y comunicación — TFG" data-en="Identity &amp; communication — Bachelor's thesis">Identidad y comunicación — TFG</p>
+          <p class="gallery-head__year">2026</p>
+        </div>
+        <div class="gallery-head__text">
+          <p class="detail__desc" id="nidoDesc">Una iniciativa solidaria enfocada a la reconstrucción simbólica del hogar en entornos de extrema pobreza desde el campo emocional del diseño.</p>
+          <div class="detail__process">
+            <button class="detail__process-toggle" aria-expanded="false" aria-controls="process-nido">
+              <span data-i18n data-es="Ideación" data-en="Ideation">Ideación</span>
+              <svg class="detail__process-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="detail__process-body" id="process-nido">
+              <p class="detail__process-text" data-i18n data-es="El nombre viene del latín &lt;em&gt;nidus&lt;/em&gt;, refugio cálido. Probé más de una decena de variantes del logotipo hasta que la &quot;i&quot; se convirtió en una persona y la &quot;n&quot; y la &quot;d&quot; en los pilares de un tejado: la palabra misma construye la idea de cobijo." data-en="The name comes from the Latin &lt;em&gt;nidus&lt;/em&gt;, a warm refuge. I tried over a dozen logo variants until the &quot;i&quot; became a person and the &quot;n&quot; and &quot;d&quot; became the pillars of a roof: the word itself builds the idea of shelter.">El nombre viene del latín <em>nidus</em>, refugio cálido. Probé más de una decena de variantes del logotipo hasta que la "i" se convirtió en una persona y la "n" y la "d" en los pilares de un tejado: la palabra misma construye la idea de cobijo.</p>
+              <div class="detail__process-grid">
+                <img loading="lazy" decoding="async" src="nido-proceso-bocetos.jpg" alt="Bocetos del proceso de creación del logotipo de Nido" class="detail__process-img" />
+                <img loading="lazy" decoding="async" src="nido-proceso-tipografia.jpg" alt="Evolución tipográfica del logotipo Nido" class="detail__process-img" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="detail__gallery">
+        <figure class="gallery__item" style="--r:1.500"><img loading="lazy" decoding="async" src="proyecto3-4.jpg" width="1920" height="1280" alt="Nido — 4" /></figure>
+        <figure class="gallery__item" style="--r:1.410"><img loading="lazy" decoding="async" src="proyecto3-1.jpg" width="1920" height="1362" alt="Nido — 1" /></figure>
+      </div>
+      </div>
+
+      <!-- ═══════════ INVESTIGACIÓN (prototipo) ═══════════
+           Cada .snap es una pantalla: el scroll encaja en ella como en el resto de la web. -->
+      <section class="research" data-color="#28347c" aria-label="Investigación de Nido">
+
+        <div class="snap research__threshold" data-reveal>
+          <p class="research__label">Investigación</p>
+          <h3 class="research__statement">Detrás del objeto,<br>una pregunta.</h3>
+          <span class="research__scroll" aria-hidden="true">↓</span>
+        </div>
+
+        <div class="snap research__grid" data-reveal>
+          <p class="research__label">01 — La pregunta</p>
+          <div class="research__body">
+            <p class="research__figure">+120 millones</p>
+            <p class="research__lead">de personas viven desplazadas.</p>
+            <p class="research__statement research__statement--md">La ayuda humanitaria garantiza que sobrevivan. ¿Quién se ocupa de que vuelvan a sentirse en casa?</p>
+          </div>
+        </div>
+
+        <div class="snap research__grid" data-reveal>
+          <p class="research__label">02 — Cómo investigué</p>
+          <ol class="research__methods">
+            <li><span>Revisión teórica</span>Psicología del desarraigo, informes de ACNUR y UNICEF.</li>
+            <li><span>Análisis de proyectos</span>Better Shelter, Shigeru Ban, UNICEF.</li>
+            <li><span>Entrevistas</span>Dos voluntarias sobre el terreno: Serres (Grecia) y Nakuru (Kenia).</li>
+          </ol>
+        </div>
+
+        <!-- 03 · Hallazgos: texto + imagen en la misma pantalla -->
+        <div class="snap research__split" data-reveal>
+          <div class="research__copy">
+            <p class="research__label">03 — Lo que encontré &nbsp;·&nbsp; i</p>
+            <h4 class="research__statement">Todo es prestado.</h4>
+            <p class="research__text">Las soluciones resuelven el cobijo, pero los espacios son estándar y fríos. Nadie puede dejar su huella.</p>
+          </div>
+          <div class="research__media"><img loading="lazy" decoding="async" src="proyecto3-12.jpg" alt="Piezas de Nido personalizando un espacio" /></div>
+        </div>
+
+        <div class="snap research__split" data-reveal>
+          <div class="research__copy">
+            <p class="research__label">03 — Lo que encontré &nbsp;·&nbsp; ii</p>
+            <h4 class="research__statement">Se da el soporte, no la herramienta.</h4>
+            <p class="research__text">Hay cartón, pero no hay color ni forma de intervenirlo.</p>
+          </div>
+          <div class="research__media"><img loading="lazy" decoding="async" src="proyecto3-5.jpg" alt="Cajas de ayuda con piezas troqueladas" /></div>
+        </div>
+
+        <div class="snap research__split" data-reveal>
+          <div class="research__copy">
+            <p class="research__label">03 — Lo que encontré &nbsp;·&nbsp; iii</p>
+            <h4 class="research__statement">La reutilización ya ocurre, pero sin diseño.</h4>
+            <p class="research__text">Los campos están llenos de cartón que llega con cada envío y se reutiliza sin ningún sistema.</p>
+          </div>
+          <div class="research__media"><img loading="lazy" decoding="async" src="proyecto3-3.png" alt="Sistema de piezas de Nido" /></div>
+        </div>
+
+        <!-- 04 · Citas -->
+        <figure class="snap research__split research__quote" data-reveal>
+          <div class="research__copy">
+            <p class="research__label">04 — Lo que dicen</p>
+            <blockquote>“En habitaciones de 14 metros cuadrados para toda la familia, todo es de todos; no existe un rincón propio.”</blockquote>
+            <figcaption>Blanca — Nakuru, Kenia</figcaption>
+          </div>
+          <div class="research__media"><img loading="lazy" decoding="async" src="proyecto3-13.jpg" alt="Estantería de cartón de Nido" /></div>
+        </figure>
+
+        <figure class="snap research__split research__split--reverse research__quote" data-reveal>
+          <div class="research__copy">
+            <p class="research__label">04 — Lo que dicen</p>
+            <blockquote>“Los niños juegan con piedras y palos ante la ausencia total de juguetes.”</blockquote>
+            <figcaption>Blanca — Nakuru, Kenia</figcaption>
+          </div>
+          <div class="research__media"><img loading="lazy" decoding="async" src="proyecto3-9.jpg" alt="Elefante de cartón de Nido" /></div>
+        </figure>
+
+        <figure class="snap research__split research__quote" data-reveal>
+          <div class="research__copy">
+            <p class="research__label">04 — Lo que dicen</p>
+            <blockquote>“La decoración se hacía en nuestro centro de voluntarios, no en sus viviendas.”</blockquote>
+            <figcaption>Julia — Serres, Grecia</figcaption>
+          </div>
+          <div class="research__media"><img loading="lazy" decoding="async" src="proyecto3-8.jpg" alt="Marco de fotos de cartón de Nido" /></div>
+        </figure>
+
+        <!-- 05 · Insight -->
+        <div class="snap research__insight" data-reveal>
+          <p class="research__label">05 — El insight</p>
+          <p class="research__statement research__statement--lg">En un lugar donde nada es tuyo, convertir el cartón que ya llega en algo personalizable devuelve agencia e identidad.</p>
+          <p class="research__note">Límites: dos entrevistas con voluntarias, no con personas refugiadas. El siguiente paso sería validarlo con usuarios reales.</p>
+        </div>
+
+        <div class="snap research__full" data-reveal>
+          <img loading="lazy" decoding="async" src="proyecto3-11.jpg" alt="Detalle del árbol de cartón de Nido" />
+        </div>
+
+        <!-- Vuelta al blanco -->
+        <div class="snap research__closing" data-reveal>
+          <p class="research__statement">El cartón que llega cada día puede ser lo que convierta una tienda en un hogar.</p>
+        </div>
+
+        <div class="snap research__full" data-reveal>
+          <img loading="lazy" decoding="async" src="proyecto3-14.jpg" alt="Campaña de Nido en fachada" />
+        </div>
+
+        <div class="snap research__end" data-reveal>
+          <div class="research__media research__media--trio">
+            <img loading="lazy" decoding="async" src="proyecto3-7.jpg" alt="Móvil de cartón de Nido, detalle" />
+            <img loading="lazy" decoding="async" src="proyecto3-6.jpg" alt="Móvil de cartón de Nido" />
+            <img loading="lazy" decoding="async" src="proyecto3-10.jpg" alt="Árbol de cartón de Nido" />
+          </div>
+          <img class="research__signoff" loading="lazy" decoding="async" src="proyecto3-2.jpg" alt="Símbolo de Nido" />
+        </div>
+
+      </section>
+
+    </div>
+
+    <!-- Go&Find -->
+    <div class="detail detail--gallery" id="detail-gofind">
+      <div class="snap project-intro">
+      <header class="gallery-head">
+        <div class="gallery-head__title">
+          <h2 class="gallery-head__name">Go&amp;Find</h2>
+          <p class="detail__meta" data-i18n data-es="Diseño de interfaz — colaboración académica" data-en="Interface design — academic collaboration">Diseño de interfaz — colaboración académica</p>
+          <p class="gallery-head__year">2025</p>
+        </div>
+        <div class="gallery-head__text">
+          <p class="detail__desc" id="gofindDesc">Go&amp;Find es un concepto de interfaz para los carritos inteligentes de Sánchez Romero. La pantalla se sincroniza con la app del cliente y su lista de la compra, mostrando un mapa interactivo con la ruta óptima hasta cada producto. Proyecto desarrollado junto a Eva Martín, Marcos Rojas y Odalis Tacuri.</p>
+          <div class="detail__process">
+            <button class="detail__process-toggle" aria-expanded="false" aria-controls="process-gofind">
+              <span data-i18n data-es="Ideación" data-en="Ideation">Ideación</span>
+              <svg class="detail__process-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="detail__process-body" id="process-gofind">
+              <p class="detail__process-text" data-i18n data-es="El reto no era tecnológico, era de tono: meter una pantalla en un supermercado premium sin que dejara de sentirse premium. Tomamos prestado el lenguaje de los navegadores de coche — la flecha que gira contigo, la distancia al siguiente giro — solo que aquí el destino es un yogur en el pasillo 4. Tarjetas redondeadas y capas translúcidas en vez de alertas frías, para que la pantalla hable como lo haría el personal de tienda." data-en="The challenge wasn&apos;t technical, it was tonal: fitting a screen into a premium supermarket without it stopping feeling premium. We borrowed the language of car navigation systems — the arrow that turns with you, the distance to the next turn — except here the destination is a yogurt in aisle 4. Rounded cards and translucent layers instead of cold alerts, so the screen speaks the way staff would.">El reto no era tecnológico, era de tono: meter una pantalla en un supermercado premium sin que dejara de sentirse premium. Tomamos prestado el lenguaje de los navegadores de coche — la flecha que gira contigo, la distancia al siguiente giro — solo que aquí el destino es un yogur en el pasillo 4. Tarjetas redondeadas y capas translúcidas en vez de alertas frías, para que la pantalla hable como lo haría el personal de tienda.</p>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="detail__gallery">
+        <figure class="gallery__item" style="--r:1.333"><img loading="lazy" decoding="async" src="proyecto4-1.png" width="1448" height="1086" alt="Go&amp;Find — 1" /></figure>
+        <figure class="gallery__item" style="--r:1.523"><img loading="lazy" decoding="async" src="proyecto4-2.5.jpg" width="1920" height="1261" alt="Go&amp;Find — 3" /></figure>
+      </div>
+      </div>
+
+      <!-- ═══════════ PROCESO (prototipo) ═══════════ -->
+      <section class="research" data-color="#364d3f" aria-label="Proceso de Go&amp;Find">
+
+        <div class="snap research__threshold" data-reveal>
+          <p class="research__label">Proceso</p>
+          <h3 class="research__statement">Detrás de la pantalla,<br>una pregunta.</h3>
+          <span class="research__scroll" aria-hidden="true">↓</span>
+        </div>
+
+        <div class="snap research__grid" data-reveal>
+          <p class="research__label">01 — El reto</p>
+          <div class="research__body">
+            <p class="research__lead">Imaginar una interfaz atípica que cumpla una función concreta y factible.</p>
+            <p class="research__statement research__statement--md">¿Y si el carrito supiera dónde está cada cosa de tu lista?</p>
+          </div>
+        </div>
+
+        <div class="snap research__grid" data-reveal>
+          <p class="research__label">02 — Cómo lo abordamos</p>
+          <ol class="research__methods">
+            <li><span>Referentes</span>Carritos inteligentes que ya se implementan en supermercados de EE. UU., como los de Amazon.</li>
+            <li><span>Pruebas con usuarios</span>Enseñamos el prototipo a personas de nuestro entorno.</li>
+            <li><span>Equipo</span>Con Eva Martín, Marcos Rojas y Odalis Tacuri. Trabajé en investigación, ideación, diseño y prototipado.</li>
+          </ol>
+        </div>
+
+        <div class="snap research__split" data-reveal>
+          <div class="research__copy">
+            <p class="research__label">03 — El insight</p>
+            <h4 class="research__statement">Nadie necesita aprender a seguir una flecha.</h4>
+            <p class="research__text">Las indicaciones del navegador del coche son la forma más conocida y aceptada de recibir instrucciones. Si la pantalla habla ese idioma, no hay nada que aprender.</p>
+          </div>
+          <div class="research__media"><img loading="lazy" decoding="async" src="proyecto4-4.jpg" alt="Mapa de Go&amp;Find con la ruta al producto" /></div>
+        </div>
+
+        <div class="snap research__split" data-reveal>
+          <div class="research__copy">
+            <p class="research__label">04 — Decisiones &nbsp;·&nbsp; i</p>
+            <h4 class="research__statement">Tu lista, convertida en ruta.</h4>
+            <p class="research__text">La pantalla se sincroniza con la app del cliente y su lista de la compra, y traza el camino óptimo hasta cada producto.</p>
+          </div>
+          <div class="research__media"><img loading="lazy" decoding="async" src="proyecto4-6.jpg" alt="Lista de la compra y mapa en Go&amp;Find" /></div>
+        </div>
+
+        <div class="snap research__split research__split--reverse" data-reveal>
+          <div class="research__copy">
+            <p class="research__label">04 — Decisiones &nbsp;·&nbsp; ii</p>
+            <h4 class="research__statement">Indicaciones como en el coche.</h4>
+            <p class="research__text">La flecha que gira contigo, la distancia al siguiente giro. Solo que aquí el destino es un yogur en el pasillo 4.</p>
+          </div>
+          <div class="research__media"><img loading="lazy" decoding="async" src="proyecto4-5.jpg" alt="Go&amp;Find confirmando un producto encontrado" /></div>
+        </div>
+
+        <div class="snap research__split" data-reveal>
+          <div class="research__copy">
+            <p class="research__label">04 — Decisiones &nbsp;·&nbsp; iii</p>
+            <h4 class="research__statement">Que hable como el personal de tienda.</h4>
+            <p class="research__text">Tarjetas redondeadas y capas translúcidas en lugar de alertas frías, para que una pantalla en un supermercado premium siga sintiéndose premium.</p>
+          </div>
+          <div class="research__media"><img loading="lazy" decoding="async" src="proyecto4-9.jpg" alt="Aviso de Go&amp;Find pidiendo ayuda al personal" /></div>
+        </div>
+
+        <div class="snap research__grid" data-reveal>
+          <p class="research__label">05 — Lo que validaría ahora</p>
+          <ol class="research__methods">
+            <li><span>Observación en tienda</span>Cómo busca la gente un producto que no sabe dónde está.</li>
+            <li><span>Test con tareas reales</span>“Encuentra el yogur”: dónde dudan, dónde se pierden.</li>
+            <li><span>Medir</span>Tiempo de compra con y sin el carrito.</li>
+          </ol>
+        </div>
+
+        <!-- Vuelta al blanco -->
+        <div class="snap research__closing" data-reveal>
+          <p class="research__statement">La mejor interfaz para un pasillo es la que ya sabes usar.</p>
+        </div>
+
+        <div class="snap research__full" data-reveal>
+          <img loading="lazy" decoding="async" src="proyecto4-3.jpg" alt="Pantalla de inicio de Go&amp;Find" />
+        </div>
+
+        <div class="snap research__end" data-reveal>
+          <div class="research__media research__media--trio">
+            <img loading="lazy" decoding="async" src="proyecto4-11.jpg" alt="App: listas" />
+            <img loading="lazy" decoding="async" src="proyecto4-12.jpg" alt="App: compra habitual" />
+            <img loading="lazy" decoding="async" src="proyecto4-13.jpg" alt="App: código QR para el carrito" />
+          </div>
+        </div>
+
+        <div class="snap research__end" data-reveal>
+          <div class="research__media research__media--trio">
+            <img loading="lazy" decoding="async" src="proyecto4-7.jpg" alt="Catálogo de productos en Go&amp;Find" />
+            <img loading="lazy" decoding="async" src="proyecto4-8.jpg" alt="Ficha de producto en Go&amp;Find" />
+            <img loading="lazy" decoding="async" src="proyecto4-2.jpg" alt="App de Sánchez Romero en el móvil" />
+          </div>
+        </div>
+
+      </section>
+
+    </div>
+
+    <!-- Pícara Burgers -->
+    <div class="detail detail--gallery" id="detail-picara">
+      <div class="snap project-intro">
+      <header class="gallery-head">
+        <div class="gallery-head__title">
+          <h2 class="gallery-head__name">Pícara Burgers</h2>
+          <p class="detail__meta" data-i18n data-es="Identidad visual — proyecto académico" data-en="Visual identity — academic project">Identidad visual — proyecto académico</p>
+          <p class="gallery-head__year">2024</p>
+        </div>
+        <div class="gallery-head__text">
+          <p class="detail__desc" id="picaraDesc">Pícara es una cadena de hamburguesas veganas. Fiel a su nombre, ofrece sabores únicos.</p>
+          <div class="detail__process">
+            <button class="detail__process-toggle" aria-expanded="false" aria-controls="process-picara">
+              <span data-i18n data-es="Ideación" data-en="Ideation">Ideación</span>
+              <svg class="detail__process-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="detail__process-body" id="process-picara">
+              <p class="detail__process-text" data-i18n data-es="No quería que Pícara cayera en el cliché de lo vegano: lo sano, lo tibio, lo que pide perdón por serlo. Quería hamburguesas con carácter, que dieran la cara — y que la dieta fuera lo de menos. El efecto Bouba/Kiki demuestra que las formas tienen sonido: los picos se leen como algo intenso, atrevido, que no pide permiso. De ahí nació la estrella, una forma con actitud antes de leer el nombre. Desde el icono hasta el sistema gráfico completo, todo parte del mismo principio: que la forma haga el trabajo antes que la palabra." data-en="I didn&apos;t want Pícara to fall into the vegan cliché: the healthy, the timid, the apologetic. I wanted burgers with attitude, that held their ground — with the diet beside the point. The Bouba/Kiki effect proves that shapes have sound: spikes read as intense, bold, unapologetic. That&apos;s where the star came from, a shape with attitude before you even read the name. From the icon to the full graphic system, everything follows the same principle — let the form do the work before the word does.">No quería que Pícara cayera en el cliché de lo vegano: lo sano, lo tibio, lo que pide perdón por serlo. Quería hamburguesas con carácter, que dieran la cara — y que la dieta fuera lo de menos. El efecto Bouba/Kiki demuestra que las formas tienen sonido: los picos se leen como algo intenso, atrevido, que no pide permiso. De ahí nació la estrella, una forma con actitud antes de leer el nombre. Desde el icono hasta el sistema gráfico completo, todo parte del mismo principio: que la forma haga el trabajo antes que la palabra.</p>
+              <div class="detail__process-grid">
+                <img loading="lazy" decoding="async" src="picara-proceso-1.png" alt="Bocetos Pícara" class="detail__process-img" />
+                <img loading="lazy" decoding="async" src="picara-proceso-2.png" alt="Variantes del logo Pícara" class="detail__process-img" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="detail__gallery">
+        <figure class="gallery__item" style="--r:1.593"><img loading="lazy" decoding="async" src="proyecto1-1.png" width="1920" height="1205" alt="Pícara — 1" /></figure>
+        <figure class="gallery__item" style="--r:0.786"><img loading="lazy" decoding="async" src="proyecto1-2.png" width="1200" height="1526" alt="Pícara — 2" /></figure>
+      </div>
+      </div>
+
+      <!-- ═══════════ PROCESO (prototipo) ═══════════ -->
+      <section class="research" data-color="#d06156" data-text="#f4f1e3" aria-label="Proceso de Pícara Burgers">
+
+        <div class="snap research__threshold" data-reveal>
+          <p class="research__label">Proceso</p>
+          <h3 class="research__statement">Detrás de la estrella,<br>una pregunta.</h3>
+          <span class="research__scroll" aria-hidden="true">↓</span>
+        </div>
+
+        <div class="snap research__grid" data-reveal>
+          <p class="research__label">01 — La pregunta</p>
+          <div class="research__body">
+            <p class="research__lead">Encargo libre, proyecto individual.</p>
+            <p class="research__statement research__statement--md">¿Puede una hamburguesería sin carne no basar toda su marca en ser vegana?</p>
+            <p class="research__text">¿Dónde está el límite entre lo identificable y lo aburrido?</p>
+          </div>
+        </div>
+
+        <div class="snap research__grid" data-reveal>
+          <p class="research__label">02 — Lo que encontré</p>
+          <div class="research__body">
+            <p class="research__lead">Analicé varias hamburgueserías veganas. La inmensa mayoría construía todo su negocio alrededor de serlo.</p>
+            <p class="research__statement research__statement--md">Lo sano, lo tibio, lo que pide perdón por serlo.</p>
+          </div>
+        </div>
+
+        <div class="snap research__split" data-reveal>
+          <div class="research__copy">
+            <p class="research__label">03 — Para quién</p>
+            <h4 class="research__statement">Para quien busca sabores intensos.</h4>
+            <p class="research__text">No solo para personas veganas o vegetarianas. La dieta es lo de menos.</p>
+          </div>
+          <div class="research__media"><img loading="lazy" decoding="async" src="proyecto1-5.png" alt="Patatas y vasos de Pícara" /></div>
+        </div>
+
+        <div class="snap research__split research__split--reverse" data-reveal>
+          <div class="research__copy">
+            <p class="research__label">04 — La clave</p>
+            <h4 class="research__statement">Las formas también suenan.</h4>
+            <p class="research__text">Me interesa cómo lo visual afecta a las personas. El efecto Bouba/Kiki muestra que asociamos las formas con picos a algo intenso y atrevido. De ahí nació la estrella.</p>
+          </div>
+          <div class="research__media"><img loading="lazy" decoding="async" src="picara-proceso-1.png" alt="Boceto de la estrella de Pícara" /></div>
+        </div>
+
+        <div class="snap research__split" data-reveal>
+          <div class="research__copy">
+            <p class="research__label">05 — El sistema</p>
+            <h4 class="research__statement">Que la forma hable antes que la palabra.</h4>
+            <p class="research__text">Desde el icono hasta el sistema gráfico completo, todo parte del mismo principio.</p>
+          </div>
+          <div class="research__media"><img loading="lazy" decoding="async" src="picara-proceso-2.png" alt="Variantes del icono de Pícara" /></div>
+        </div>
+
+        <div class="snap research__split research__split--reverse" data-reveal>
+          <div class="research__copy">
+            <p class="research__label">06 — La acogida</p>
+            <h4 class="research__statement">Lejos del cliché.</h4>
+            <p class="research__text">Profesores y compañeros vegetarianos destacaron que la marca se alejara del cliché al que estaban acostumbrados.</p>
+          </div>
+          <div class="research__media"><img loading="lazy" decoding="async" src="proyecto1-3.png" alt="Carteles de Pícara" /></div>
+        </div>
+
+        <div class="snap research__grid" data-reveal>
+          <p class="research__label">07 — Lo que validaría ahora</p>
+          <ol class="research__methods">
+            <li><span>Test de percepción</span>Enseñar la marca a gente que come carne, sin decir que es vegana: ¿qué transmite?</li>
+            <li><span>Comparativa</span>Ponerla junto a marcas veganas al uso y ver cuál eligen y por qué.</li>
+          </ol>
+        </div>
+
+        <!-- Vuelta al blanco -->
+        <div class="snap research__closing" data-reveal>
+          <p class="research__statement">Una hamburguesería vegana que no necesita decirlo.</p>
+        </div>
+
+        <div class="snap research__full" data-reveal>
+          <img loading="lazy" decoding="async" src="proyecto1-4.png" alt="Cartel de Pícara en la calle" />
+        </div>
+
+      </section>
+
+    </div>
+
+    <!-- Mirtha -->
+    <div class="detail detail--gallery" id="detail-mirtha">
+      <header class="gallery-head">
+        <div class="gallery-head__title">
+          <h2 class="gallery-head__name">Mirtha</h2>
+          <p class="detail__meta" data-i18n data-es="Diseño tipográfico — proyecto académico" data-en="Typographic design — academic project">Diseño tipográfico — proyecto académico</p>
+          <p class="gallery-head__year">2024</p>
+        </div>
+        <div class="gallery-head__text">
+          <p class="detail__desc" id="mirthaDesc">Este proyecto tipográfico explora las premisas tipográficas tradicionales, analizando los alfabetos y runas de diferentes culturas, como la griega y la vikinga.</p>
+          <div class="detail__process">
+            <button class="detail__process-toggle" aria-expanded="false" aria-controls="process-mirtha">
+              <span data-i18n data-es="Ideación" data-en="Ideation">Ideación</span>
+              <svg class="detail__process-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="detail__process-body" id="process-mirtha">
+              <p class="detail__process-text" data-i18n data-es="Mirtha es el nombre de mi madre. Tiene origen griego, y eso fue el punto de partida: los alfabetos que construyeron las letras que usamos hoy — el griego y las runas vikingas — y el punto donde esos dos mundos se tocan. Una tipografía que habla de raíces pero no suena a historia antigua." data-en="Mirtha is my mother&apos;s name. It has Greek origins, and that was the starting point: the alphabets that built the letters we use today — Greek and Viking runes — and the point where those two worlds meet. A typeface that speaks of roots without sounding like ancient history.">Mirtha es el nombre de mi madre. Tiene origen griego, y eso fue el punto de partida: los alfabetos que construyeron las letras que usamos hoy — el griego y las runas vikingas — y el punto donde esos dos mundos se tocan. Una tipografía que habla de raíces pero no suena a historia antigua.</p>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="detail__gallery">
+        <figure class="gallery__item" style="--r:1.415"><img loading="lazy" decoding="async" src="proyecto5-1.jpg" width="842" height="595" alt="Mirtha — 1" /></figure>
+        <figure class="gallery__item" style="--r:1.415"><img loading="lazy" decoding="async" src="proyecto5-2.jpg" width="842" height="595" alt="Mirtha — 2" /></figure>
+      </div>
+    </div>
+
+    <!-- Pablo I -->
+    <div class="detail detail--gallery" id="detail-pablo">
+      <header class="gallery-head">
+        <div class="gallery-head__title">
+          <h2 class="gallery-head__name">Pablo I</h2>
+          <p class="detail__meta" data-i18n data-es="Diseño de producto — proyecto académico" data-en="Product design — academic project">Diseño de producto — proyecto académico</p>
+          <p class="gallery-head__year">2023</p>
+        </div>
+        <div class="gallery-head__text">
+          <p class="detail__desc" id="pabloDesc">Una versión de la icónica lámpara del diseñador italiano Achille Castiglioni, Splugen Brau. Su estructura tubular, creada mediante impresión 3D, proporciona luz indirecta ocultando la bombilla.</p>
+          <div class="detail__process">
+            <button class="detail__process-toggle" aria-expanded="false" aria-controls="process-pablo">
+              <span data-i18n data-es="Ideación" data-en="Ideation">Ideación</span>
+              <svg class="detail__process-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="detail__process-body" id="process-pablo">
+              <p class="detail__process-text" data-i18n data-es="¿Qué pasa si reduces un objeto icónico del diseño a un cubo? Esa fue la pregunta que me hice — no para rediseñar el original, sino para entender qué queda de un objeto cuando lo llevas a su geometría más simple: cómo cambia el modo en que lo tocamos, lo modificamos, nos relacionamos con él. Esa pregunta se volvió construible pieza a pieza, hasta encontrar la forma que ves aquí." data-en="What happens if you reduce an iconic design object to a cube? That was the question I asked myself — not to redesign the original, but to understand what&apos;s left of an object once you strip it down to its simplest geometry: how that changes the way we touch it, modify it, relate to it. That question became buildable piece by piece, until it found the shape you see here.">¿Qué pasa si reduces un objeto icónico del diseño a un cubo? Esa fue la pregunta que me hice — no para rediseñar el original, sino para entender qué queda de un objeto cuando lo llevas a su geometría más simple: cómo cambia el modo en que lo tocamos, lo modificamos, nos relacionamos con él. Esa pregunta se volvió construible pieza a pieza, hasta encontrar la forma que ves aquí.</p>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="detail__gallery">
+        <figure class="gallery__item" style="--r:0.993"><img loading="lazy" decoding="async" src="proyecto2-1.png" width="1920" height="1934" alt="Pablo I — 1" /></figure>
+        <figure class="gallery__item" style="--r:1.033"><img loading="lazy" decoding="async" src="proyecto2-2.png" width="1920" height="1858" alt="Pablo I — 2" /></figure>
+      </div>
+    </div>
+
+  </div><!-- /view-detail -->
+
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox">
+    <button id="lbClose">×</button>
+    <button id="lbPrev" class="lb-arrow">&#8249;</button>
+    <img id="lbImg" src="" alt="" />
+    <p id="lbCount" aria-live="polite"></p>
+    <button id="lbNext" class="lb-arrow">&#8250;</button>
+  </div>
+
+  <script>if (!location.hash) history.replaceState(null, "", "#nido");</script>
+  <script src="index.js?v=20261021-1910"></script>
+  <script src="prototipo-nido.js?v=7"></script>
+
+  <!-- GoatCounter desactivado en el prototipo -->
+</body>
+</html>
